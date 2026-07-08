@@ -1,0 +1,419 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="armurdf2">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00130187403139649 -1.5521591692642E-18 0.00783094039008161"
+        rpy="0 0 0" />
+      <mass
+        value="1.74500384474712" />
+      <inertia
+        ixx="0.00299306423700423"
+        ixy="1.0954362632018E-19"
+        ixz="1.46702398114622E-20"
+        iyy="0.00298052481473051"
+        iyz="3.9169326521377E-21"
+        izz="0.00586636576774619" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="0.0149741001891826 0.0198559193316517 0.02395981172388"
+        rpy="0 0 0" />
+      <mass
+        value="0.502445762693931" />
+      <inertia
+        ixx="0.000320323129559966"
+        ixy="-5.36917149240315E-05"
+        ixz="3.57533295279838E-05"
+        iyy="0.000432916542259198"
+        iyz="-6.74962134852735E-05"
+        izz="0.000455340943166276" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j1"
+    type="revolute">
+    <origin
+      xyz="0 0 0.0685"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-1.6"
+      upper="1.6"
+      effort="21"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="1.57"
+      soft_lower_limit="-1.57"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="link2">
+    <inertial>
+      <origin
+        xyz="0.112017938376976 0.00624173984776114 -2.77555756156289E-17"
+        rpy="0 0 0" />
+      <mass
+        value="0.523225379521248" />
+      <inertia
+        ixx="0.000156159948860133"
+        ixy="-1.17916209768075E-20"
+        ixz="9.18531332945751E-20"
+        iyy="0.00198054888254268"
+        iyz="-4.34273508428075E-20"
+        izz="0.00190653943458375" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j2"
+    type="revolute">
+    <origin
+      xyz="0 -0.02155 0.045"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="link2" />
+    <axis
+      xyz="0 -1 0" />
+    <limit
+      lower="-0.2"
+      upper="3.2"
+      effort="21"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="3.2"
+      soft_lower_limit="-0.2"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="link3">
+    <inertial>
+      <origin
+        xyz="0.0395242603085524 -0.018818659014978 0.0397486760940671"
+        rpy="0 0 0" />
+      <mass
+        value="0.402051758546524" />
+      <inertia
+        ixx="0.000228581795089627"
+        ixy="6.48026179856053E-05"
+        ixz="-0.000100207181187044"
+        iyy="0.000329496197198602"
+        iyz="4.30861355563996E-05"
+        izz="0.000321828588680808" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j3"
+    type="revolute">
+    <origin
+      xyz="0.177 0.0585 0"
+      rpy="0 0 0" />
+    <parent
+      link="link2" />
+    <child
+      link="link3" />
+    <axis
+      xyz="0 1 0" />
+    <limit
+      lower="-0.5"
+      upper="4.0"
+      effort="21"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="4.0"
+      soft_lower_limit="-0.5"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="link4">
+    <inertial>
+      <origin
+        xyz="-0.147496604135957 4.68375338513738E-16 0.109478301710351"
+        rpy="0 0 0" />
+      <mass
+        value="0.467376900244878" />
+      <inertia
+        ixx="0.000467349910983158"
+        ixy="8.9753771454615E-21"
+        ixz="0.000449020069596756"
+        iyy="0.00105138496810629"
+        iyz="3.88424328316383E-20"
+        izz="0.00072454953868296" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j4"
+    type="revolute">
+    <origin
+      xyz="0.032107 -0.025 0.081348"
+      rpy="0 0 0" />
+    <parent
+      link="link3" />
+    <child
+      link="link4" />
+    <axis
+      xyz="-0.77897 0 0.62706" />
+    <limit
+      lower="-3.2"
+      upper="3.2"
+      effort="5"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="3.14"
+      soft_lower_limit="-3.14"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="link5">
+    <inertial>
+      <origin
+        xyz="-0.0465316361417895 -3.12996156770495E-14 0.00772279864622183"
+        rpy="0 0 0" />
+      <mass
+        value="0.305760609971395" />
+      <inertia
+        ixx="0.000108614836225163"
+        ixy="5.99015780290954E-20"
+        ixz="-1.69976555015292E-05"
+        iyy="0.000189021081475563"
+        iyz="-3.73897098253565E-22"
+        izz="0.000187351511951254" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.647058823529412 0.619607843137255 0.588235294117647 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j5"
+    type="revolute">
+    <origin
+      xyz="-0.18274 0 0.17406"
+      rpy="0 0 0" />
+    <parent
+      link="link4" />
+    <child
+      link="link5" />
+    <axis
+      xyz="0.62706 0 0.77897" />
+    <limit
+      lower="-2.3"
+      upper="2.3"
+      effort="5"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="2.2"
+      soft_lower_limit="-2.2"
+      k_velocity="0" />
+  </joint>
+  <link
+    name="link6">
+    <inertial>
+      <origin
+        xyz="-0.0241685898221014 -8.38087001365714E-07 -0.0552064127211158"
+        rpy="0 0 0" />
+      <mass
+        value="0.229200554753691" />
+      <inertia
+        ixx="0.00011715726322029"
+        ixy="-3.29782723192295E-07"
+        ixz="5.31478606947339E-06"
+        iyy="7.1005663701988E-05"
+        iyz="2.65503244886666E-07"
+        izz="0.00012087113198588" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.898039215686275 0.917647058823529 0.929411764705882 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://armurdf2/meshes/link6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="j6"
+    type="revolute">
+    <origin
+      xyz="-0.093081 0 0.025505"
+      rpy="0 0 0" />
+    <parent
+      link="link5" />
+    <child
+      link="link6" />
+    <axis
+      xyz="-0.77897 0 0.62706" />
+    <limit
+      lower="-2.0"
+      upper="2.0"
+      effort="5"
+      velocity="0" />
+    <safety_controller
+      soft_upper_limit="2.0"
+      soft_lower_limit="-2.0"
+      k_velocity="0" />
+  </joint>
+</robot>
